@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { width: 320px; font-family: 'Segoe UI', sans-serif; padding: 15px; margin: 0; background: #f8fafc; }
+    
+    /* Badge de Gains Premium */
+    .savings-badge {
+      background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+      color: white;
+      padding: 12px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+    }
+    .savings-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; opacity: 0.9; display: block; }
+    .savings-amount { font-size: 24px; font-weight: 800; }
+
+    .card { background: white; padding: 15px; border-radius: 12px; border: 1px solid #e2e8f0; text-align: center; }
+    
+    .header { display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }
+    .logo { width: 28px; height: 28px; margin-right: 8px; border-radius: 6px; }
+    h2 { font-size: 16px; color: #1e293b; margin: 0; }
+
+    #price-display { font-size: 26px; font-weight: bold; color: #059669; margin: 8px 0; }
+    #product-name { font-size: 12px; color: #64748b; margin-bottom: 15px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; height: 32px; }
+    
+    button { width: 100%; padding: 12px; border: none; border-radius: 8px; background: #2563eb; color: white; font-weight: 600; cursor: pointer; transition: 0.2s; }
+    button:hover { background: #1d4ed8; }
+    
+    .list-section { margin-top: 25px; }
+    .list-title { font-size: 13px; font-weight: 700; color: #475569; margin-bottom: 12px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; }
+    #tracking-list { max-height: 200px; overflow-y: auto; }
+    
+    .product-item { background: white; padding: 10px; border-radius: 8px; margin-bottom: 8px; font-size: 11px; display: flex; justify-content: space-between; align-items: center; border: 1px solid #f1f5f9; }
+    .delete-btn { color: #ef4444; cursor: pointer; font-weight: bold; padding: 5px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="savings-badge">
+    <span class="savings-label">Économies Réalisées</span>
+    <span class="savings-amount" id="total-savings">0.00 €</span>
+  </div>
+
+  <div class="card">
+    <div class="header">
+      <img src="icon48.jpg" class="logo">
+      <h2>Vantage AI</h2>
+    </div>
+    <div id="product-name">Analyse de la page...</div>
+    <div id="price-display">-- €</div>
+    <button id="track-btn">Surveiller ce prix</button>
+    <div id="status-msg" style="font-size: 10px; margin-top: 8px; color: #64748b;"></div>
+  </div>
+
+  <div class="list-section">
+    <div class="list-title">Mes produits suivis</div>
+    <div id="tracking-list"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>>
